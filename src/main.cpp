@@ -1,0 +1,15 @@
+#include "engine.h"
+#include <iostream>
+
+int main() {
+    Engine engine;
+    
+    if (!engine.Initialize(1280, 720, "ENGINE_3D")) {
+        std::cerr << "Failed to initialize engine" << std::endl;
+        return 1;
+    }
+    
+    engine.Run();
+    
+    return 0;
+}

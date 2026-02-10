@@ -1,0 +1,32 @@
+# Build directory
+build/
+Debug/
+Release/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Executable
+ENGINE_3D
+ENGINE_3D.exe
+
+# Compiled binaries
+*.out
+bin/
